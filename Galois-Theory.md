@@ -1,0 +1,3 @@
+Galois theory explores the properties of symmetry groups. Among other things, it has been used to prove the insolubility of the quintic equation, design uniformly redundant arrays for x ray astronomy and in [error checking codes](https://en.wikipedia.org/wiki/Cyclic_redundancy_check).
+
+I'm currently learning this subject with the textbook [Galois Theory through Exercises](http://www.math.chalmers.se/Math/Grundutb/GU/MMA310/A15/GaloisBookAug2015Student.pdf).
