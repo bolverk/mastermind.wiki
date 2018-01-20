@@ -1,0 +1,9 @@
+One of the challenges of behavioural psychology is explaining irrational behaviour. This includes decisions that are illogical, self contradictory or that the person making them is unable justify them. [Dan Ariely](http://danariely.com/) has made a name for himself by designing simple experiments that demonstrate irrational decision making. Another example is [individuals who incur great risk to save the lives of complete strangers](http://www.radiolab.org/story/how-be-hero/). 
+
+Most of the time people do make rational decisions. Hence, the challenge is not only to explain why we make irrational decisions when we do, but also how come we make rational decisions the rest of the time.
+
+A similar pattern occurs also in software engineering. There are some algorithms that work most of the time, but might give the wrong results for a specific choice of input. This is actually by design, and not due to a "bug". Sometimes an accurate algorithm just takes too long to produce the answer, so developers instead implement an optimised algorithm. By optimised, I mean tweaked to run faster, often at the cost of accuracy.
+
+To illustrate the concept of optimisation, let's consider a program that compares texts, using a computer that can only compare a pair of words at a time. The sure-fire to do it would be to go over all the words. However, an optimised approach might be to compare every second word. If you just choose two random texts (Moby Dick and Lord of the Rings, for example), then the second approach will work just fine. However, if you compare two shopping lists that only differ by a single item, then the second algorithm might conclude that they are the same, when in fact they are different. 
+
+Optimisation makes sense even from a Darwinian perspective. An organism that is able to make a decision faster has an advantage over its peers. This would be true so long as the instances where the wrong decision is made are rate enough.  
